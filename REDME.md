@@ -1,45 +1,19 @@
 # ⭐ El Favorito
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Proyecto-El%20Favorito-gold?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Estado-Online-success?style=for-the-badge" />
-</p>
+\<p align="center">   \<a href="[https://elfavorito.site.je/?i](https://elfavorito.site.je/?i)" target="\_blank">     \<img src="[https://image.thum.io/get/width/1200/crop/800/https://elfavorito.site.je/?i](https://image.thum.io/get/width/1200/crop/800/https://elfavorito.site.je/?i)" alt="Vista previa de El Favorito" width="100%">   \</a> \</p>
 
-## 🌐 Página web oficial
+\<p align="center">   \<a href="[https://elfavorito.site.je/?i](https://elfavorito.site.je/?i)">     \<img src="[https://img.shields.io/badge/🚀\_ABRIR_EL_FAVORITO-Visitar%20página-gold?style=for-the-badge](https://img.shields.io/badge/🚀_ABRIR_EL_FAVORITO-Visitar%20página-gold?style=for-the-badge)" alt="Abrir El Favorito">   \</a> \</p>
 
-<p align="center">
-  <a href="https://elfavorito.site.je/?i">
-    <strong>🚀 VISITAR EL FAVORITO</strong>
-  </a>
-</p>
+## 🌐 Sitio web
 
-**Enlace:** https://elfavorito.site.je/?i
+**El Favorito:** [https://elfavorito.site.je/?i](https://elfavorito.site.je/?i)
 
 ## 📌 Descripción
 
-**El Favorito** es un proyecto web que cuenta con su propia página en línea, accesible desde cualquier dispositivo con conexión a Internet.
-
-## ✨ Características
-
-- 🌐 Acceso directo desde Internet.
-- 📱 Accesible desde dispositivos móviles y computadoras.
-- ⚡ Página web disponible en línea.
-- 🔗 Enlace directo al sitio oficial.
-
-## 🖥️ Vista previa
-
-Visita la página para conocer el proyecto:
-
-👉 [**Abrir El Favorito**](https://elfavorito.site.je/?i)
-
-## 📄 Información
-
-- **Proyecto:** El Favorito
-- **Sitio web:** https://elfavorito.site.je/?i
-- **Plataforma:** Web
+Página web oficial de El Favorito.
 
 ---
 
-<p align="center">
-  Hecho con ❤️ para El Favorito.
-</p>
+\<p align="center">
+&#x20; Hecho con ❤️ para El Favorito.
+\</p>
